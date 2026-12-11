@@ -25,6 +25,7 @@ import githubLogo from '../assets/GitHub.png';
 import figmaLogo from '../assets/Figma.png';
 import dockerLogo from '../assets/Docker.png';
 import ProblemSolvingCards from '../cards/ProblemSolvingCards';
+import postgreLogo from '../assets/postgre.png';
 
 
 const Skills = () => {
@@ -47,7 +48,8 @@ const Skills = () => {
 
   const databaseTech = [
     { name: "MySQL", icon: <img src={mySqlLogo} alt="MySQL" className="w-7 h-7 " /> },
-    { name: "MongoDB", icon: <img src={mongoDbLogo} alt="MongoDB" className="w-7 h-7 rounded-2xl" /> }
+    { name: "MongoDB", icon: <img src={mongoDbLogo} alt="MongoDB" className="w-7 h-7 rounded-2xl" /> },
+    { name: "PostgreSQL", icon: <img src={postgreLogo} alt="MongoDB" className="w-7 h-7 rounded-2xl" /> }
   ];
 
   const tools = [

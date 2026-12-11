@@ -16,7 +16,7 @@ const Experience = () => {
       location: "Chennai, India",
       isCurrentlyWorking: true,
       image: tcsLogo,
-      description: "Working as a System Engineer, contributing to the development of scalable software applications, with a focus on backend development, API integration, and delivering reliable solutions in collaboration with cross-functional teams.",
+      description: "Currently working as a System Engineer, contributing to software development and cloud deployment. Involved in building and enhancing applications, and delivering scalable, reliable cloud-based solutions.",
     },
     {
       designation: "Software Engineer Trainee",
@@ -28,7 +28,7 @@ const Experience = () => {
       location: "Chennai, India",
       isCurrentlyWorking: false,
       image: cognizantLogoSymbol,
-      description: "Working as a Software Engineer, contributing to enterprise-level applications and collaborating with cross-functional teams to deliver high-quality solutions.",
+      description: "Worked as a junior Software Engineer, contributing to enterprise-level applications and collaborating with cross-functional teams to deliver high-quality solutions.",
     },
     {
       designation: "Campus Ambassador",

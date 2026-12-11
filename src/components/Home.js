@@ -7,7 +7,7 @@ import { Typewriter } from 'react-simple-typewriter';
 import { LINKEDIN_LINK, HACKERRANK_LINK, GITHUB_LINK, LEETCODE_LINK } from '../constants/links'
 
 const Home = () => {
-    const domain = ["Junior Software Engineer", "Tech Enthusiast"];
+    const domain = ["Software Engineer", "Tech Enthusiast"];
     const [showPreview, setShowPreview] = useState(false);
     // const [visibleJob, setVisibleJob] = useState("");
 

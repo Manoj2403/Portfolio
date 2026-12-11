@@ -16,7 +16,11 @@ import {
   REDDIT_LINK,
   QUORA_LINK
 } from '../constants/links'
-
+import {
+  MessageCircle,
+  GraduationCap,
+  Code2
+} from "lucide-react";
 const Contact = () => {
 
   const socialAcc = [
@@ -64,7 +68,8 @@ const Contact = () => {
         via-customGreen to-transparent animate-pulse"/>
 
       <h1 className='text-4xl font-bold text-customPink mb-0 text-center font-cursive animate-fade-in'>
-        Reach Me
+        {/* Reach Me */}
+        Let's Talk 
       </h1>
 
       {/* Main Container */}

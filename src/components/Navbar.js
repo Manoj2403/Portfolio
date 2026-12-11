@@ -17,7 +17,7 @@ const Navbar = ({
 
   const navOptions = [
     {
-      name: "ABOUT",
+      name: "PROFILE",
       ref: aboutRef
     },
     {
@@ -29,7 +29,7 @@ const Navbar = ({
       ref: skillsRef
     },
     {
-      name: "EDUCATION",
+      name: "ACADEMICS",
       ref: educationRef
     },
     {
@@ -37,7 +37,7 @@ const Navbar = ({
       ref: projectsRef
     },
     {
-      name: "CONTACT",
+      name: "REACH ME",
       ref: contactRef
     }
   ];
