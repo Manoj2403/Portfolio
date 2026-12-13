@@ -27,11 +27,10 @@ import dockerLogo from '../assets/Docker.png';
 import ProblemSolvingCards from '../cards/ProblemSolvingCards';
 import postgreLogo from '../assets/postgre.png';
 
-
 const Skills = () => {
   const frontendTech = [
     { name: "HTML", icon: <img src={htmlLogo} alt="HTML" className="w-7 h-7 rounded-2xl" /> },
-    { name: "CSS", icon: <img src={css3Logo} alt="Css" className="w-7 h-7 rounded-2xl  " /> },
+    { name: "CSS", icon: <img src={css3Logo} alt="Css" className="w-7 h-7 rounded-2xl" /> },
     { name: "React JS", icon: <img src={reactLogo} alt="React" className="w-7 h-7 rounded-2xl" /> },
     { name: "JavaScript", icon: <img src={javacsriptLogo} alt="JS" className="w-7 h-7 rounded-2xl" /> },
     { name: "Tailwind CSS", icon: <img src={tailwindLogo} alt="Tailwind" className="w-7 h-7 rounded-2xl" /> },
@@ -47,9 +46,9 @@ const Skills = () => {
   ];
 
   const databaseTech = [
-    { name: "MySQL", icon: <img src={mySqlLogo} alt="MySQL" className="w-7 h-7 " /> },
+    { name: "MySQL", icon: <img src={mySqlLogo} alt="MySQL" className="w-7 h-7" /> },
     { name: "MongoDB", icon: <img src={mongoDbLogo} alt="MongoDB" className="w-7 h-7 rounded-2xl" /> },
-    { name: "PostgreSQL", icon: <img src={postgreLogo} alt="MongoDB" className="w-7 h-7 rounded-2xl" /> }
+    { name: "PostgreSQL", icon: <img src={postgreLogo} alt="PostgreSQL" className="w-7 h-7 rounded-2xl" /> }
   ];
 
   const tools = [
@@ -58,7 +57,7 @@ const Skills = () => {
     { name: "Eclipse", icon: <img src={eclipseLogo} alt="Eclipse" className="w-7 h-7 rounded-2xl" /> },
     { name: "Git", icon: <img src={gitLogo} alt="Git" className="w-7 h-7 rounded-2xl" /> },
     { name: "GitHub", icon: <img src={githubLogo} alt="Github" className="w-7 h-7 rounded-2xl" /> },
-    { name: "Figma", icon: <img src={figmaLogo} alt="Figma" className="w-7 h-7 " /> }
+    { name: "Figma", icon: <img src={figmaLogo} alt="Figma" className="w-7 h-7" /> }
   ];
 
   const areasOfInterest = [
@@ -75,67 +74,42 @@ const Skills = () => {
     <span
       key={index}
       className={`flex items-center gap-2 p-3 font-medium mx-1 hover:scale-[1.02] transition-transform duration-300 ease-in-out animate-fade-up
-        ${index % 2 === 0 ? "bg-white backdrop-blur-md rounded-3xl border-white" : "bg-customGreen rounded-3xl border-customGreen"} `}
+        ${index % 2 === 0 ? "bg-white backdrop-blur-md rounded-3xl border-white" : "bg-customGreen rounded-3xl border-customGreen"}`}
     >
       {skill.icon && <span className="">{skill.icon}</span>}
       {skill.name}
     </span>
   );
 
+  const renderCategoryCard = (title, items) => (
+    <div className="relative bg-white/10 backdrop-blur-md border border-customGreen shadow-lg rounded-2xl p-6">
+      <h3 className="text-2xl font-semibold mb-3 text-center text-customPink font-cursive">{title}</h3>
+      <span className="absolute top-4 right-4 bg-customGreen/50 text-white text-sm font-bold px-3 py-1 rounded-lg shadow-md flex items-center gap-1">
+        <FaGraduationCap className='text-base text-black' /> {items.length}
+      </span>
+      <div className="flex flex-wrap gap-5">
+        {items.map(renderSkill)}
+      </div>
+    </div>
+  );
+
   return (
-    <div>
-      <div className="block lg:hidden w-full h-[1px] bg-gradient-to-r from-transparent via-customGreen to-transparent animate-pulse" />
-      <h1 className="text-4xl font-bold text-customGreen mb-20 text-center animate-fade-in font-cursive"> Tech Stack - The Level-Up Tools 😉 </h1>
+    <div className="py-6">
+      <div className="block lg:hidden w-full h-[1px] bg-gradient-to-r from-transparent via-customGreen to-transparent animate-pulse mb-6" />
+      <h1 className="text-4xl font-bold text-customGreen mb-12 text-center animate-fade-in font-cursive">
+        Tech Stack - The Level-Up Tools 😉
+      </h1>
 
-      <div className="flex flex-col lg:flex-row items-start mx-10 ">
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 flex-[2] animate-fade-right">
-          <div className="bg-white/10 backdrop-blur-md border  border-customGreen shadow-lg rounded-2xl p-6">
-            {/* <img src={image2}/> */}
-            <h3 className="text-2xl font-semibold mb-3 text-center text-customPink font-cursive">Frontend</h3>
-            <span className="absolute top-4 right-4 bg-customGreen/50 text-white text-sm font-bold px-3 py-1 rounded-lg shadow-md flex items-center gap-1">
-              <FaGraduationCap className='text-base text-black' /> {frontendTech.length}
-            </span>
-            <div className="flex flex-wrap gap-5">
-              {frontendTech.map(renderSkill)}
-            </div>
-          </div>
-
-          <div className="bg-white/10 backdrop-blur-md border border-customGreen shadow-lg rounded-2xl p-6">
-            <h3 className="text-2xl font-semibold mb-3 text-center text-customPink font-cursive">Backend</h3>
-            <span className="absolute top-4 right-4 bg-customGreen/50 text-white text-sm font-bold px-3 py-1 rounded-lg shadow-md flex items-center gap-1">
-              <FaGraduationCap className='text-base text-black' /> {backendTech.length}
-            </span>
-            <div className="flex flex-wrap gap-5">
-              {backendTech.map(renderSkill)}
-            </div>
-          </div>
-
-          <div className="bg-white/10 backdrop-blur-md border border-customGreen shadow-lg rounded-2xl p-6">
-            <h3 className="text-2xl font-semibold mb-3 text-center text-customPink font-cursive">Database</h3>
-            <span className="absolute top-4 right-4 bg-customGreen/50 text-white text-sm font-bold px-3 py-1 rounded-lg shadow-md flex items-center gap-1">
-              <FaGraduationCap className='text-base text-black' /> {databaseTech.length}
-            </span>
-            <div className="flex flex-wrap gap-5">
-              {databaseTech.map(renderSkill)}
-            </div>
-          </div>
-
-          <div className="bg-white/10 backdrop-blur-md border border-customGreen shadow-lg rounded-2xl p-6">
-            <h3 className="text-2xl font-semibold mb-3 text-center text-customPink font-cursive">Tools</h3>
-            <span className="absolute top-4 right-4 bg-customGreen/50 text-white text-sm font-bold px-3 py-1 rounded-lg shadow-md flex items-center gap-1">
-              <FaGraduationCap className='text-base text-black' /> {tools.length}
-            </span>
-            <div className="flex flex-wrap gap-5">
-              {tools.map(renderSkill)}
-            </div>
-          </div>
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start mx-4 sm:mx-8 lg:mx-10">
+        <div className="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-6 animate-fade-right">
+          {renderCategoryCard("Frontend", frontendTech)}
+          {renderCategoryCard("Backend", backendTech)}
+          {renderCategoryCard("Database", databaseTech)}
+          {renderCategoryCard("Tools", tools)}
         </div>
 
-
-        {/* Illustration image */}
-        <div className='flex flex-col'>
-
-          <div className="flex-[1] flex justify-center animate-fade-left">
+        <div className="lg:col-span-4 flex flex-col gap-6">
+          <div className="flex justify-center animate-fade-left">
             <img
               src={image1}
               alt="Tech Illustration"
@@ -143,20 +117,15 @@ const Skills = () => {
             />
           </div>
 
-          <div className='animate-fade-left'>
+          <div className="animate-fade-left">
             <ProblemSolvingCards />
           </div>
         </div>
-
-        {/*Pulse */}
-        <div className="hidden lg:block w-1 h-72 bg-customGreen my-auto relative">
-          <div className="absolute inset-0 blur-sm bg-customGreen animate-pulse" />
-        </div>
       </div>
 
-      <div className="mt-10 mx-20 relative bg-gradient-to-r from-customGreen/20 via-black/30 to-customGreen/20 
+      <div className="mt-10 mx-4 sm:mx-8 lg:mx-20 relative bg-gradient-to-r from-customGreen/20 via-black/30 to-customGreen/20 
                       backdrop-blur-md border border-customGreen shadow-xl rounded-2xl p-8
-                      hover:scale-[1.02] transition-transform duration-300 ease-in-out animate-fade-in" >
+                      hover:scale-[1.02] transition-transform duration-300 ease-in-out animate-fade-in">
         <h3 className="text-3xl font-bold mb-5 text-center text-customPink tracking-wide font-cursive">
           🚀 Areas Of Interest
         </h3>
@@ -177,111 +146,7 @@ const Skills = () => {
           ))}
         </div>
       </div>
-
-      {/* <div>
-
-  <h1 className="text-4xl font-bold text-customGreen mb-20 text-center animate-fade-in font-cursive">
-    Tech Stack - The Level-Up Tools 😉
-  </h1>
-
-  <div className="flex flex-col lg:flex-row items-stretch mx-10 min-h-[520px]">
-    <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 flex-[2] animate-fade-right">
-      <div className="bg-white/10 backdrop-blur-md border border-customGreen shadow-lg rounded-2xl p-6">
-        <h3 className="text-2xl font-semibold mb-3 text-center text-customPink font-cursive">Frontend</h3>
-        <span className="absolute top-4 right-4 bg-customGreen/50 text-white text-sm font-bold px-3 py-1 rounded-lg shadow-md flex items-center gap-1">
-          <FaGraduationCap className='text-base text-black' /> {frontendTech.length}
-        </span>
-        <div className="flex flex-wrap gap-5">
-          {frontendTech.map(renderSkill)}
-        </div>
-      </div>
-
-      <div className="bg-white/10 backdrop-blur-md border border-customGreen shadow-lg rounded-2xl p-6">
-        <h3 className="text-2xl font-semibold mb-3 text-center text-customPink font-cursive">Backend</h3>
-        <span className="absolute top-4 right-4 bg-customGreen/50 text-white text-sm font-bold px-3 py-1 rounded-lg shadow-md flex items-center gap-1">
-          <FaGraduationCap className='text-base text-black' /> {backendTech.length}
-        </span>
-        <div className="flex flex-wrap gap-5">
-          {backendTech.map(renderSkill)}
-        </div>
-      </div>
-
-      <div className="bg-white/10 backdrop-blur-md border border-customGreen shadow-lg rounded-2xl p-6">
-        <h3 className="text-2xl font-semibold mb-3 text-center text-customPink font-cursive">Database</h3>
-        <span className="absolute top-4 right-4 bg-customGreen/50 text-white text-sm font-bold px-3 py-1 rounded-lg shadow-md flex items-center gap-1">
-          <FaGraduationCap className='text-base text-black' /> {databaseTech.length}
-        </span>
-        <div className="flex flex-wrap gap-5">
-          {databaseTech.map(renderSkill)}
-        </div>
-      </div>
-
-      <div className="bg-white/10 backdrop-blur-md border border-customGreen shadow-lg rounded-2xl p-6">
-        <h3 className="text-2xl font-semibold mb-3 text-center text-customPink font-cursive">Tools</h3>
-        <span className="absolute top-4 right-4 bg-customGreen/50 text-white text-sm font-bold px-3 py-1 rounded-lg shadow-md flex items-center gap-1">
-          <FaGraduationCap className='text-base text-black' /> {tools.length}
-        </span>
-        <div className="flex flex-wrap gap-5">
-          {tools.map(renderSkill)}
-        </div>
-      </div>
     </div>
-
-    <div className="flex flex-col flex-1 justify-between">
-      <div className="flex justify-center animate-fade-left">
-        <img
-          src={image1}
-          alt="Tech Illustration"
-          className="max-w-md w-full object-contain drop-shadow-lg rounded-2xl"
-        />
-      </div>
-
-      <div className="flex justify-center">
-        <div className="w-full max-w-xs aspect-square">
-          <ProblemSolvingCards />
-        </div>
-      </div>
-    </div>
-
-    <div className="my-auto w-20 h-20 sm:w-0 sm:h-0 lg:w-1 lg:h-72 bg-customGreen relative mx-10">
-      <div className="absolute inset-0 blur-sm bg-customGreen animate-pulse" />
-    </div>
-  </div>
-
-  <div className="mt-10 mx-20 relative bg-gradient-to-r from-customGreen/20 via-black/30 to-customGreen/20 
-                  backdrop-blur-md border border-customGreen shadow-xl rounded-2xl p-8
-                  hover:scale-[1.02] transition-transform duration-300 ease-in-out animate-fade-up">
-    <h3 className="text-3xl font-bold mb-5 text-center text-customPink tracking-wide font-cursive">
-      🚀 Areas Of Interest
-    </h3>
-    <span className="absolute top-4 right-4 bg-customGreen/70 text-white text-sm font-bold px-3 py-1 rounded-lg shadow-md flex items-center gap-1">
-      <FaGraduationCap className="text-base text-black" /> {areasOfInterest.length}
-    </span>
-    <div className="flex flex-wrap justify-center gap-6">
-      {areasOfInterest.map((skill, index) => (
-        <span
-          key={index}
-          className={`px-5 py-3 rounded-2xl font-medium shadow-md cursor-pointer transition-all duration-300
-            ${index % 2 === 0
-              ? "bg-customGreen/40 text-white hover:bg-customGreen hover:scale-105"
-              : "bg-white/20 text-customPink hover:bg-white hover:text-black hover:scale-105"}`}
-        >
-          {skill.name}
-        </span>
-      ))}
-    </div>
-  </div>
-</div> */}
-
-
-    </div>
-
-
-
-
-
-
-
   )
 }
 

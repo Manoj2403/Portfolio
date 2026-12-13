@@ -2,7 +2,7 @@ import React from 'react'
 import schoolImg from '../assets/school.png'
 import graduationCap from '../assets/graduation-cap.png'
 import book2 from '../assets/book2.png'
-import locationImg from '../assets/location (1).png'
+import locationImg from '../assets/location.png'
 
 const Education = () => {
   const education = [

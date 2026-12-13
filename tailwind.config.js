@@ -10,6 +10,10 @@ module.exports = {
         customGreen: "#34D399",
         customTeal: "#3DC2EC",
         customOrange: "orange"
+        // customPink: "#09090B",
+        // customGreen: "#18181B",
+        // customTeal: "#10B981",
+        // customOrange: "orange"
       },
 
       animation: {

@@ -6,7 +6,7 @@ import instagram from '../assets/instagram1.png'
 import Modal from '../cards/Modal'
 import LocationModal from '../cards/LocationModal'
 import gmail from '../assets/mail.png'
-import location from '../assets/location (1).png'
+import location from '../assets/location.png'
 import reddit from '../assets/reddit_logo.png'
 import quora from '../assets/quora.png'
 import {

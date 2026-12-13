@@ -150,6 +150,7 @@ function App() {
 
   return (
     <div className='bg-gradient-to-r from-[#0f172a] to-[#1e1b4b] '>
+    {/* // <div className='bg-gradient-to-r from-[#0D0A14] to-[#8B5CF6] '> */}
       {isTodaySpecial && <SpecialDaysCard onClose={() => setIsTodaySpecial(false)} dayDetails={specialDay} />}
       <Navbar
         activeSection={activeSection}
